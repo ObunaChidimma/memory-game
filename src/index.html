@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Memory-game</title>
+</head>
+
+<body>
+  <!-- Welcome Screen -->
+  <div class="welcome-screen">
+    <h1>Welcome to the Memory Game 🎮</h1>
+    <input type="text" id="player-name" placeholder="Enter your name" />
+    <button id="continue-btn">Continue</button>
+  </div>
+
+  <!-- Countdown Popup -->
+  <div class="popup">
+    <div class="popup-content">
+      <p id="popup-msg"></p>
+      <span id="countdown">3</span>
+    </div>
+  </div>
+
+  <!-- Game Container -->
+  <div class="game-container">
+    <header>
+      <h2 id="player-display"></h2>
+      <div id="stats">
+        <div id="stats-row">
+          <span id="moves">Moves: 0</span>
+          <span id="timer">01:00</span>
+        </div>
+        <button id="restart">🔄 Restart</button>
+      </div>
+    </header>
+    <div class="game-board"></div>
+  </div>
+
+  <!-- End Popup -->
+  <div class="end-popup">
+    <div class="popup-content">
+      <p class="end-msg"></p>
+      <button id="play-again">Play Again</button>
+      <button id="new-game">New Game</button>
+    </div>
+  </div>
+
+  <!-- Confetti -->
+  <canvas id="confetti-canvas"></canvas>
+</body>
+
+</html>
